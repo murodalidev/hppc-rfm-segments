@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# generated data (made by the scripts, too big for GitHub)
+data/clean/
+data/synth_*/
+figures/*.tmp

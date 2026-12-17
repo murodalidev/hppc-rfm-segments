@@ -1,0 +1,4 @@
+date,user,host,tag,mode,P,rows,customers,K,iters,checksum,t_read,t_rfm,t_kmeans,t_comm,t_total,S,E
+2026-12-17T23:52:11,murodalidev,murodalidev-pc,scaling,mpi,1,15588500,117560,4,32,5fa8119e47,0.2067,0.6985,0.5825,0.005,1.4877,1.0,1.0
+2026-12-17T23:52:18,murodalidev,murodalidev-pc,scaling,mpi,2,15588500,117560,4,32,5fa8119e47,0.1211,0.3721,0.3321,0.0487,0.8077,1.84,0.92
+2026-12-17T23:52:22,murodalidev,murodalidev-pc,scaling,mpi,4,15588500,117560,4,32,5fa8119e47,0.0684,0.2404,0.2059,0.0544,0.4929,3.02,0.76
