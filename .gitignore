@@ -226,3 +226,4 @@ __marimo__/
 data/clean/
 data/synth_*/
 figures/*.tmp
+_*
